@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Thanks for visiting</title><desc id="d">Crafted with care in Tunisia.</desc>
+<style>
+.sans{font-family:'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif} .serif{font-family:Georgia,'Iowan Old Style','Times New Roman',serif} .mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+@keyframes wv{to{transform:translateX(300px)}} .wv{animation:wv linear infinite}</style>
+
+<defs><clipPath id="c"><rect width="1200" height="250" rx="28"/></clipPath>
+<radialGradient id="g" cx=".5" cy="1" r=".8"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".25"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient></defs>
+<g clip-path="url(#c)"><rect width="1200" height="250" fill="#07080D"/><rect width="1200" height="250" fill="url(#g)"/><path d="M-300 170 q 75 -16 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0" stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="1.5" class="wv" style="animation-duration:9s"/><path d="M-300 182 q 75 -22 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.5" class="wv" style="animation-duration:12s"/><path d="M-300 194 q 75 -12 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0 t 150 0" stroke="#F472B6" stroke-opacity="0.3" stroke-width="1.5" class="wv" style="animation-duration:7s"/></g>
+<rect x=".5" y=".5" width="1199" height="249" rx="27.5" stroke="#1C2230"/>
+
+<mask id="cm"><rect x="-40" y="-40" width="80" height="80" fill="#fff"/><circle cx="5" cy="0" r="14.5" fill="#000"/></mask>
+<g transform="translate(596.0,58) scale(0.9)">
+  <circle r="18" fill="#F43F5E" mask="url(#cm)"/>
+  <path d="M0,-10 L2.25,-3.09 L9.51,-3.09 L3.63,1.18 L5.88,8.09 L0,3.82 L-5.88,8.09 L-3.63,1.18 L-9.51,-3.09 L-2.25,-3.09 Z" fill="#F43F5E" transform="translate(6.5,0) scale(.82) rotate(-18)"/>
+</g>
+<text class="serif" x="600.0" y="128" font-size="40" font-style="italic" fill="#E8ECF4" text-anchor="middle">Thanks for scrolling this far.</text>
+<text class="mono" x="600.0" y="166" font-size="14" letter-spacing="2.5" fill="#8A93A6" text-anchor="middle">CRAFTED WITH CARE IN TUNISIA — LET'S BUILD SOMETHING REMARKABLE</text>
+
+</svg>

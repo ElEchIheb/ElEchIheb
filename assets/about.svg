@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="598" viewBox="0 0 1200 598" fill="none" role="img" aria-labelledby="t d">
+<title id="t">About Iheb El Ech</title><desc id="d">Full-Stack Engineer (AI/NLP, DevOps) studying a Master's in Intelligent Web Applications. Builds web apps, mobile apps, ML systems and games.</desc>
+<style>
+.sans{font-family:'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif} .serif{font-family:Georgia,'Iowan Old Style','Times New Roman',serif} .mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:translateX(0)}}
+.l{opacity:0;animation:in .45s ease-out forwards}
+@keyframes blink{50%{opacity:0}} .cur{opacity:0;animation:in .3s ease-out forwards, blink 1.05s steps(1) infinite}
+</style>
+
+<defs><radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".22"/><stop offset=".6" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1200" height="598" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="598" fill="#0C0F16"/>
+  <rect width="1200" height="598" fill="url(#gl)"/>
+  <rect width="1200" height="60" fill="#090B11"/>
+  <path d="M0 60H1200" stroke="#1C2230"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="597" rx="23.5" stroke="#1C2230"/>
+<circle cx="34" cy="30" r="7" fill="#FF5F57"/><circle cx="58" cy="30" r="7" fill="#FEBC2E"/><circle cx="82" cy="30" r="7" fill="#28C840"/>
+<text class="mono" x="600.0" y="35" font-size="14" fill="#5B6478" text-anchor="middle">iheb@tunis — ~/about — zsh</text>
+<text class="mono" x="1168" y="35" font-size="13" fill="#5B6478" text-anchor="end">UTF-8 · LF</text>
+
+<mask id="cm2"><rect x="-40" y="-40" width="80" height="80" fill="#fff"/><circle cx="5" cy="0" r="14.5" fill="#000"/></mask>
+<g transform="translate(1104,528) scale(1.1)">
+  <circle r="18" fill="#F43F5E" mask="url(#cm2)"/>
+  <path d="M0,-10 L2.25,-3.09 L9.51,-3.09 L3.63,1.18 L5.88,8.09 L0,3.82 L-5.88,8.09 L-3.63,1.18 L-9.51,-3.09 L-2.25,-3.09 Z" fill="#F43F5E" transform="translate(6.5,0) scale(.82) rotate(-18)"/>
+</g>
+<text class="l mono" x="56" y="122" font-size="19" xml:space="preserve" style="animation-delay:0.25s"><tspan fill="#F472B6">$ </tspan><tspan fill="#E8ECF4">whoami</tspan></text>
+<text class="l mono" x="56" y="154" font-size="19" xml:space="preserve" style="animation-delay:0.47s"><tspan fill="#E8ECF4">Iheb El Ech</tspan><tspan fill="#8A93A6"> — software engineer from Tunisia</tspan></text>
+<text class="l mono" x="56" y="186" font-size="19" xml:space="preserve" style="animation-delay:0.69s"></text>
+<text class="l mono" x="56" y="218" font-size="19" xml:space="preserve" style="animation-delay:0.91s"><tspan fill="#F472B6">$ </tspan><tspan fill="#E8ECF4">cat </tspan><tspan fill="#5EEAD4">about.json</tspan></text>
+<text class="l mono" x="56" y="250" font-size="19" xml:space="preserve" style="animation-delay:1.13s"><tspan fill="#8A93A6">{</tspan></text>
+<text class="l mono" x="56" y="282" font-size="19" xml:space="preserve" style="animation-delay:1.35s"><tspan fill="#8A93A6">  </tspan><tspan fill="#A78BFA">"role"</tspan><tspan fill="#8A93A6">:</tspan><tspan fill="#8A93A6">     </tspan><tspan fill="#5EEAD4">"Full-Stack Engineer · AI / NLP · DevOps"</tspan><tspan fill="#8A93A6">,</tspan></text>
+<text class="l mono" x="56" y="314" font-size="19" xml:space="preserve" style="animation-delay:1.57s"><tspan fill="#8A93A6">  </tspan><tspan fill="#A78BFA">"studying"</tspan><tspan fill="#8A93A6">:</tspan><tspan fill="#8A93A6"> </tspan><tspan fill="#5EEAD4">"Master's in Intelligent Web Applications"</tspan><tspan fill="#8A93A6">,</tspan></text>
+<text class="l mono" x="56" y="346" font-size="19" xml:space="preserve" style="animation-delay:1.79s"><tspan fill="#8A93A6">  </tspan><tspan fill="#A78BFA">"builds"</tspan><tspan fill="#8A93A6">:</tspan><tspan fill="#8A93A6">   </tspan><tspan fill="#8A93A6">[</tspan><tspan fill="#5EEAD4">"web apps"</tspan><tspan fill="#8A93A6">, </tspan><tspan fill="#5EEAD4">"mobile apps"</tspan><tspan fill="#8A93A6">, </tspan><tspan fill="#5EEAD4">"ML systems"</tspan><tspan fill="#8A93A6">, </tspan><tspan fill="#5EEAD4">"games"</tspan><tspan fill="#8A93A6">]</tspan><tspan fill="#8A93A6">,</tspan></text>
+<text class="l mono" x="56" y="378" font-size="19" xml:space="preserve" style="animation-delay:2.01s"><tspan fill="#8A93A6">  </tspan><tspan fill="#A78BFA">"stack"</tspan><tspan fill="#8A93A6">:</tspan><tspan fill="#8A93A6">    </tspan><tspan fill="#8A93A6">[</tspan><tspan fill="#5EEAD4">"Angular"</tspan><tspan fill="#8A93A6">, </tspan><tspan fill="#5EEAD4">"React"</tspan><tspan fill="#8A93A6">, </tspan><tspan fill="#5EEAD4">"Symfony"</tspan><tspan fill="#8A93A6">, </tspan><tspan fill="#5EEAD4">"Express"</tspan><tspan fill="#8A93A6">, </tspan><tspan fill="#5EEAD4">"FastAPI"</tspan><tspan fill="#8A93A6">, </tspan><tspan fill="#5EEAD4">"Flutter"</tspan><tspan fill="#8A93A6">]</tspan><tspan fill="#8A93A6">,</tspan></text>
+<text class="l mono" x="56" y="410" font-size="19" xml:space="preserve" style="animation-delay:2.23s"><tspan fill="#8A93A6">  </tspan><tspan fill="#A78BFA">"loves"</tspan><tspan fill="#8A93A6">:</tspan><tspan fill="#8A93A6">    </tspan><tspan fill="#5EEAD4">"putting NLP &amp; deep learning into real products"</tspan><tspan fill="#8A93A6">,</tspan></text>
+<text class="l mono" x="56" y="442" font-size="19" xml:space="preserve" style="animation-delay:2.45s"><tspan fill="#8A93A6">  </tspan><tspan fill="#A78BFA">"ships"</tspan><tspan fill="#8A93A6">:</tspan><tspan fill="#8A93A6">    </tspan><tspan fill="#5EEAD4">"from first sketch to production, DevOps included"</tspan><tspan fill="#8A93A6">,</tspan></text>
+<text class="l mono" x="56" y="474" font-size="19" xml:space="preserve" style="animation-delay:2.67s"><tspan fill="#8A93A6">  </tspan><tspan fill="#A78BFA">"motto"</tspan><tspan fill="#8A93A6">:</tspan><tspan fill="#8A93A6">    </tspan><tspan fill="#5EEAD4">"Solving problems is what I do best."</tspan></text>
+<text class="l mono" x="56" y="506" font-size="19" xml:space="preserve" style="animation-delay:2.89s"><tspan fill="#8A93A6">}</tspan></text>
+<text class="l mono" x="56" y="538" font-size="19" style="animation-delay:3.11s"><tspan fill="#F472B6">$ </tspan></text><rect class="cur" x="80" y="521" width="11" height="22" fill="#5EEAD4" style="animation-delay:3.11s,3.11s"/>
+
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="56" viewBox="0 0 210 56" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Facebook</title><desc id="d">Facebook</desc>
+<style>
+.sans{font-family:'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif} .serif{font-family:Georgia,'Iowan Old Style','Times New Roman',serif} .mono{font-family:ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<defs><clipPath id="c"><rect width="210" height="56" rx="28"/></clipPath>
+<radialGradient id="g" cx="0" cy=".5" r="1"><stop offset="0" stop-color="#1877F2" stop-opacity=".22"/><stop offset=".7" stop-color="#1877F2" stop-opacity="0"/></radialGradient></defs>
+<g clip-path="url(#c)"><rect width="210" height="56" fill="#0C0F16"/><rect width="210" height="56" fill="url(#g)"/></g>
+<rect x=".5" y=".5" width="209" height="55" rx="27.5" stroke="#1C2230"/>
+<g transform="translate(28,28)"><circle r="13" fill="#1877F2"/><text class="sans" x="1" y="8" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">f</text></g>
+<text class="sans" x="56" y="34" font-size="16.5" font-weight="650" fill="#E8ECF4">Facebook</text>
+<path d="M176 32.5L184 24.5M178 24.5H184V30.5" stroke="#8A93A6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>
