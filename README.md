@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/iheb-el-ech"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:ihebelleuch6@gmail.com"><img src="./assets/btn-email.svg" height="46" alt="Email" /></a>&nbsp;
-  <a href="https://instagram.com/elechiheb"><img src="./assets/btn-instagram.svg" height="46" alt="Instagram" /></a>&nbsp;
-  <a href="https://facebook.com/dangernoob1920"><img src="./assets/btn-facebook.svg" height="46" alt="Facebook" /></a>
+  <a href="https://linkedin.com/in/iheb-el-ech"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:ihebelleuch6@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email" /></a>&nbsp;
+  <a href="https://instagram.com/elechiheb"><img src="./assets/btn-instagram.svg" height="38" alt="Instagram" /></a>&nbsp;
+  <a href="https://facebook.com/dangernoob1920"><img src="./assets/btn-facebook.svg" height="38" alt="Facebook" /></a>
 </p>
 
 <br/>
@@ -99,10 +99,10 @@
 <img src="./assets/section-05.svg" width="100%" alt="05 — Let's connect" />
 
 <p align="center">
-  <a href="https://linkedin.com/in/iheb-el-ech"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:ihebelleuch6@gmail.com"><img src="./assets/btn-email.svg" height="46" alt="Email" /></a>&nbsp;
-  <a href="https://instagram.com/elechiheb"><img src="./assets/btn-instagram.svg" height="46" alt="Instagram" /></a>&nbsp;
-  <a href="https://facebook.com/dangernoob1920"><img src="./assets/btn-facebook.svg" height="46" alt="Facebook" /></a>
+  <a href="https://linkedin.com/in/iheb-el-ech"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:ihebelleuch6@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email" /></a>&nbsp;
+  <a href="https://instagram.com/elechiheb"><img src="./assets/btn-instagram.svg" height="38" alt="Instagram" /></a>&nbsp;
+  <a href="https://facebook.com/dangernoob1920"><img src="./assets/btn-facebook.svg" height="38" alt="Facebook" /></a>
 </p>
 
 <p align="center">
